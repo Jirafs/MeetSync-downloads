@@ -1,7 +1,7 @@
 # MeetSync — скачать Android-бету
 
 
-**Текущая тестовая версия: 0.3.46.** [Скачать APK](https://github.com/Jirafs/MeetSync-downloads/releases/download/v0.3.46-beta.1/MeetSync-0.3.46-beta.apk) · [Описание и ограничения](https://github.com/Jirafs/MeetSync-downloads/releases/tag/v0.3.46-beta.1)
+**Текущая тестовая версия: 0.3.47.** [Скачать APK](https://github.com/Jirafs/MeetSync-downloads/releases/download/v0.3.47-beta.1/MeetSync-0.3.47-beta.apk) · [Описание и ограничения](https://github.com/Jirafs/MeetSync-downloads/releases/tag/v0.3.47-beta.1)
 
 
 [Открыть сборки и скачать APK](https://github.com/Jirafs/MeetSync-downloads/releases)
